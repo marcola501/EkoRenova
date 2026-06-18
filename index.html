@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ekojoias</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="import.css">
+    <style>
+        :root{
+            --cor-de-fundo: #F8FAFC;
+        }
+        body{
+            padding: 0;
+            margin: 0;
+        }
+        header a{
+            animation-name: fadeIn;
+            animation-duration: 1s;
+        }
+        @keyframes fadeIn{
+            from{
+                opacity: 0;
+                pointer-events: none;
+            }
+            to{
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-emerald-50">
+    <header class="bg-green-700 text-white p-4 mb-[6vh] w-full">
+        <nav class="flex space-x-4">
+            <a href="#" class="hover:text-[104%] hover:underline">Home</a>
+            <a href="#" class="hover:text-[104%] hover:underline">Sobre</a>
+            <a href="#" class="hover:text-[104%] hover:underline">Equipe</a>
+            <a href="#" class="hover:text-[104%] hover:underline">Contact</a>
+        </nav>
+    </header>
+
+
+    <div class="w-[80%] md:w-[70%] mx-auto text-center bg-linear-to-r from-green-700 to-emerald-400 rounded-2xl p-6 text-white shadow-lg">
+        <h1 class="text-[9vw] md:text-[7vw] lg:text-[3vw] font-bold font-mono text-white">
+            <span class="text-green-300">Eko</span>Renova
+        </h1>
+        <p class="mt-4 font-medium">Transformando óleo residual em sustentabilidade e oportunidades para o Baixo São Francisco.</p>
+        <p class="mt-[2%] text-gray-200">Projeto de Inovação Social — IFS Câmpus Propriá</p>
+    </div>
+    <div class=" my-[10%] mx-auto wx-auto bg-gray-200 grid justify-center w-[80vw] md:w-[70vw] p-5 rounded-b-2xl rounded-t-xl border-t-4 border-amber-500">
+        <h1 class="text-4xl font-bold">O Problema</h1>
+        <h3 class="text-2xl text-amber-500 mb-[2rem]">Um descarte simples pode contaminar milhares de litros de água</h3>
+        <p>Você sabia que um único litro de óleo de cozinha descartado incorretamente pode contaminar até 25 mil litros de água? Quando jogado na pia, no solo ou diretamente nos rios, o óleo forma uma camada impermeável que bloqueia a entrada de luz e oxigênio, destruindo a vida aquática e comprometendo os recursos hídricos que toda a população depende.
+
+No Baixo São Francisco  e especialmente em Propriá , o descarte inadequado de óleo ainda é uma realidade cotidiana. A falta de informação e de pontos de coleta acessíveis faz com que esse resíduo acabe nas pias domésticas, nas ruas e nos cursos d'água, agravando problemas de saneamento básico e prejudicando o meio ambiente de toda a região.
+
+O Rio São Francisco é patrimônio do povo sergipano. Protegê-lo começa em gestos pequenos, como saber onde e como descartar o óleo que usamos todos os dias.</p>
+    </div>
+</body>
+</html>
